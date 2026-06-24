@@ -4,57 +4,132 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Divagaran<span>Portfolio</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
     <!-- Hero Section -->
     <header id="hero">
-        <img src="assets/images/profile.png" alt="Profile Photo" class="profile-img">
-        <h1>Hi, I'm <span>Divagaran Muthuvelan</span></h1>
-        <p class="typing">Web Developer | AI Enthusiast | Problem Solver</p>
-        <a href="#projects" class="btn">See My Work</a>
+        <div class="hero-content">
+            <p class="hero-subtitle">Welcome to my portfolio</p>
+            <h1>Hi, I'm <span>Divagaran Muthuvelan</span></h1>
+            <p class="typing">Web Developer | AI Enthusiast | Problem Solver</p>
+            <p class="hero-copy">I build beautiful, responsive websites and AI-powered experiences with clean design, smooth interactions, and a focus on real-world impact.</p>
+            <a href="#projects" class="btn">See My Work</a>
+        </div>
+        <div class="hero-image">
+            <div class="image-frame">
+                <img src="assets/images/profile.png" alt="Profile Photo" class="profile-img">
+            </div>
+        </div>
     </header>
 
     <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Hey there! I am Divagaran, a passionate 3rd-year IT student with a knack for turning complex tech ideas into elegant, functional solutions. From coding dynamic websites to exploring the latest in AI and machine learning, I love diving into challenges that push me to think creatively and learn continuously.
+    <section id="about" class="full-page-section section-light">
+        <div class="section-content">
+            <h2>About Me</h2>
+            <p>Hey there! I am Divagaran, a passionate 3rd-year IT student with a knack for turning complex tech ideas into elegant, functional solutions. From coding dynamic websites to exploring the latest in AI and machine learning, I love diving into challenges that push me to think creatively and learn continuously.
 
 When I am not debugging code or experimenting with new frameworks, you will probably find me brainstorming innovative projects, exploring tech trends, or geeking out over futuristic ideas that could shape the way we live and work.
 
 I am all about blending creativity with logic, and I aim to build projects that are not just functional, but also engaging, interactive, and a little fun too. Let’s code something amazing together!</p>
+
+            <div class="about-cards">
+                <article class="about-card">
+                    <h3>Personal Portfolio Website</h3>
+                    <ul>
+                        <li>Designed and developed a responsive portfolio website.</li>
+                        <li>Built dedicated sections for profile, skills, and projects.</li>
+                        <li>Improved practical knowledge of frontend development and UI design.</li>
+                    </ul>
+                </article>
+                <article class="about-card">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Communication</li>
+                        <li>Teamwork</li>
+                        <li>Adaptability</li>
+                        <li>Problem Solving</li>
+                        <li>Quick Learning</li>
+                    </ul>
+                </article>
+                <article class="about-card">
+                    <h3>Certifications</h3>
+                    <ul>
+                        <li>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate – Oracle University (May 2025)</li>
+                        <li>Google Cloud Cybersecurity Certificate</li>
+                        <li>Cybersecurity Course – Naan Mudhalvan Scheme</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
     </section>
 
     <!-- Projects Section -->
-    <section id="projects">
+    <section id="projects" class="section-dark">
         <h2>My Projects</h2>
-        <div class="project-grid">
+        <div class="project-scroll">
             <div class="project-card">
                 <img src="assets/images/project1.png" alt="Project 1">
                 <h3>Web Development Project</h3>
-                <p>“An interactive portfolio website with a sleek dark theme and dynamic dashboard, showcasing projects, skills, and achievements. Features smooth animations, responsive design, and real-time data display for an engaging user experience.”</p>
+                <p>An interactive portfolio website with a sleek dark theme and dynamic dashboard, showcasing projects, skills, and achievements.</p>
             </div>
             <div class="project-card">
                 <img src="assets/images/project2.png" alt="Project 2">
                 <h3>AI/ML Project</h3>
-                <p>“An AI-driven road safety system that analyzes traffic accident data to predict high-risk zones and suggest preventive measures, using machine learning models for real-time insights and enhanced traffic management.”</p>
+                <p>An AI-driven road safety system that analyzes accident data to predict high-risk zones and suggest preventive measures.</p>
             </div>
-            <!-- Add more project cards here -->
+            <div class="project-card">
+                <img src="assets/images/project3.png" alt="Project 3">
+                <h3>Responsive UI Design</h3>
+                <p>A modern single-page application with fluid layouts, mobile-ready interactions, and polished user experience.</p>
+            </div>
+            <div class="project-card">
+                <img src="assets/images/project4.png" alt="Project 4">
+                <h3>Interactive Dashboard</h3>
+                <p>A data-driven dashboard built with clean visuals, performance-aware components, and user-friendly controls.</p>
+            </div>
         </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact">
+    <section id="contact" class="section-light">
         <h2>Contact Me</h2>
-        <p>Email: m.d.garan2005@gmail.com</p>
-        <div class="social-icons">
-            <a href="#"><img src="assets/icons/github.svg" alt="GitHub"></a>
-            <a href="#"><img src="assets/icons/linkedin.svg" alt="LinkedIn"></a>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <p>Email: m.d.garan2005@gmail.com</p>
+                <div class="social-icons">
+                    <a href="https://github.com/Divagaran-M"><img src="assets/icons/github.svg" alt="GitHub"></a>
+                    <a href="https://www.linkedin.com/in/divagaran-muthuvelan"><img src="assets/icons/linkedin.svg" alt="LinkedIn"></a>
+                </div>
+            </div>
+            <form class="feedback-form">
+                <h3>Feedback Portal</h3>
+                <p>Share your thoughts or ask a question and I’ll get back to you.</p>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your message..." required></textarea>
+                <button type="submit" class="btn">Send Feedback</button>
+            </form>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2025 Divagaran Muthuvelan. All rights reserved.</p>
+        <p>&copy; 2026 Divagaran Muthuvelan. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>
